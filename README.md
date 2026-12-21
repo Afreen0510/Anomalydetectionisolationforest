@@ -76,3 +76,4 @@ Use `docker compose down` to stop the stack while retaining data. `docker compos
 |---|---|
 | [Afreen0510](https://github.com/Afreen0510) | Project Owner & Developer |
 | [Nazia0611](https://github.com/Nazia0611) | Project Collaborator |
+| [Jyothsna-30209](https://github.com/Jyothsna-30209) | Project Collaborator |
